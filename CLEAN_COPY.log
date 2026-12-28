@@ -1,0 +1,10 @@
+n=80 exact unit circles=228 expected=228 OK
+n=100 exact unit circles=288 expected=288 OK
+n=120 exact unit circles=342 expected=342 OK
+tamper control n=80 moved-point count=224 (<228 required)
+controls OK
+ALL CHECKS PASS
+n=80 pair-census unit circles=228 expected=228 OK min centre separation=1.04e-04 closest non-incidence=1.03e-04
+n=100 pair-census unit circles=288 expected=288 OK min centre separation=2.53e-06 closest non-incidence=2.51e-06
+n=120 pair-census unit circles=342 expected=342 OK min centre separation=2.53e-05 closest non-incidence=2.51e-05
+ALL CHECKS PASS
